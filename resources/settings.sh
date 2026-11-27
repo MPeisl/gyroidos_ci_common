@@ -59,6 +59,7 @@ parse_cli() {
         echo "-m, --mode        	Test \"dev\", \"production\", or \"ccmode\" image? Default is \"dev\""
         echo "-e, --enable-hsm <serial> <vid> <pid> <pin>	Test with given hsm"
         echo "--test-pkcs11 <module>	Test with PKCS#11 token via given module (e.g. libsofthsm2.so)"
+        echo "                      	(CI runs this as a second pass, after a softtoken pass without the flag)"
         echo "-k, --skip-rootca	Skip attempt to copy custom root CA to image"
         echo "-r, --scripts-dir	Specify directory containing signing scripts (gyroidos_build repo)"
         exit 1

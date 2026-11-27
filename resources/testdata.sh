@@ -5,7 +5,7 @@ do_create_testconfigs() {
 # Create container configuration files for tests
 # -----------------------------------------------
 
-if [[ -z "$SCHSM_SERIAL" ]];then
+if [[ -z "$HSM_SERIAL" ]];then
 
 cat > ./testcontainer.conf << EOF
 name: "testcontainer"
